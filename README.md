@@ -1,9 +1,6 @@
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="MaxJubayerYT. Android developer, Minecraft modder and YouTube content creator." src="assets/banner-light.svg" width="900">
-</picture>
+  
+# Hi, it's me MaxJubayerYT (aka. MaxDev)
 
 <br>
 
